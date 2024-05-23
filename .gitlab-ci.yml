@@ -16,7 +16,7 @@ on_compile_failure:
   stage: build
   script:
     - cat template.log
-  when: on_error
+  when: always
   only:
     - main
 
