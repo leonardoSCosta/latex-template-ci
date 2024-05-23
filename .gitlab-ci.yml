@@ -3,7 +3,10 @@ compile:
   image: registry.gitlab.com/islandoftex/images/texlive:latest
   script:
     - cd texto/
-    - make pdf
+    # - make pdf
+    - pdflatex template.tex
+    - biber template
+    - pdflatex template.tex
     - ls
     - mv template.pdf ../
   artifacts:
@@ -16,7 +19,7 @@ on_compile_failure:
   stage: build
   script:
     - cat template.log
-  when: always
+  when: on_failure
   only:
     - main
 
