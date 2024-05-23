@@ -1,0 +1,32 @@
+compile:
+  stage: build
+  image: blang/latex:ctanfull
+  script:
+    - cd texto/
+    - make pdf
+    - ls
+    - mv template.pdf ../
+  artifacts:
+    paths:
+      - template.pdf  # instruct GitLab to keep the main.pdf file
+  only:
+    - main
+
+on_compile_failure:
+  stage: build
+  script:
+    - cat template.log
+  when: on_failure
+  only:
+    - main
+
+pages:
+  stage: deploy
+  script:
+    - mkdir public  # create a folder called public
+    - cp template.pdf public  # copy the pdf file into the public folder
+  artifacts:
+    paths:
+      - public  # instruct GitLab to keep the public folder
+  only:
+    - main
