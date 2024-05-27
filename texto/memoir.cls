@@ -83,7 +83,7 @@
   \expandafter\protected@xdef\csname #1\endcsname}
 \newcommand{\@name@unresp@xdef}[1]{%
   \expandafter\unrestored@protected@xdef\csname #1\endcsname}
-\newcommand{\@namelet}[1]{%
+\newcommand{\@nameletfei}[1]{%
   \expandafter\let\csname #1\endcsname}
 \newcommand{\@namelongdef}[1]{%
   \long\expandafter\def\csname #1\endcsname}
@@ -108,7 +108,7 @@
 \newcommand\memsetlengthmax[3]{\ifdim#2>#3\setlength{#1}{#2}\else\setlength{#1}{#3}\fi}
 
 \newcommand*{\@memfakeusepackage}[1]{%
-  \@namelet{ver@#1.sty}\@empty}
+  \@nameletfei{ver@#1.sty}\@empty}
 
 \providecommand*{\EmulatedPackage}{}
 \renewcommand*{\EmulatedPackage}[1]{%
@@ -134,7 +134,7 @@
 \@onlypreamble\@emulated@package
 
 \newcommand*{\DisemulatePackage}[1]{%
-  \@namelet{ver@#1.\@pkgextension}\relax}
+  \@nameletfei{ver@#1.\@pkgextension}\relax}
 \@onlypreamble\DisemulatePackage
 
 \IfFormatAtLeastTF{2020/10/01}{
@@ -187,8 +187,8 @@
       \fi
     \fi
     \@firstofone
-    {\@namelet{#1-m@mfb}\relax
-     \@namelet{#1-m@mfe}\relax
+    {\@nameletfei{#1-m@mfb}\relax
+     \@nameletfei{#1-m@mfe}\relax
     }%
   }
  %% \fi
@@ -9409,7 +9409,7 @@
 %%%                                      - > \skip\footins#1 % [RS]
   \newcounter{footnote#1}%                       -> \c@footnote#1
   \@nameuse{c@footnote#1} \z@%                   -> \c@footnote#1=0
-  \global\@namelet{p@footnote#1} \@empty%        -> \p@footnote#1
+  \global\@nameletfei{p@footnote#1} \@empty%        -> \p@footnote#1
   \@namedef{thefootnote#1}{\arabic{footnote#1}}% -> \thefootnote#1
   \@namedef{foottextfont#1}{\foottextfont}%      -> \foottextfont#1
   \m@makefootnote{#1}%                           -> \footnote#1
@@ -9432,7 +9432,7 @@
   \m@make@footgroup{#1}%                         -> \@footgroup#1
   \expandafter\newinsert\csname @mpfootins#1\endcsname% -> \@mpfootins#1
   \newcounter{mpfootnote#1}%                     -> \c@mpfootnote#1
-  \global\@namelet{p@mpfootnote#1}\@empty
+  \global\@nameletfei{p@mpfootnote#1}\@empty
   \@namedef{thempfootnote#1}{\itshape\alph{mpfootnote#1}}%
   \m@make@mpfootnotetext{#1}%                    -> \@mpfootnotetext#1
   \ifartopt\else%  [RS]
@@ -11112,7 +11112,7 @@
   \fi
   \@verbatim\@maybeobeytabs\verbatim@start}
 \def\endverbatim{\endtrivlist\endgroup\@doendpe}
-\@namelet{endverbatim*}\endverbatim
+\@nameletfei{endverbatim*}\endverbatim
 
 \newcommand{\setupcomment}{%
   \let\do\@makeother\dospecials\catcode`\^^M\active
@@ -11438,7 +11438,7 @@
   \verbatim@start}
 \def\endboxedverbatim{\bvendrulehook\endtrivlist\endgroup\@doendpe}
 \@namedef{boxedverbatim*}{\let\frenchspacing\@gobble \boxedverbatim}
-\@namelet{endboxedverbatim*}\endboxverbatim
+\@nameletfei{endboxedverbatim*}\endboxverbatim
 
 \def\boxverb@toprule{\bvtoprulehook
   \@@line{\bvleftsidehook \bvtopmidhook \bvrightsidehook}}
