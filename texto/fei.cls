@@ -194,15 +194,15 @@
 \SetAlCapSty{} % estilo da primeira parte da legenda (remove negrito padrão)
 \SetAlCapFnt{\normalsize} % fonte da primeira parte da legenda
 
-\let\l@algocf\l@figure
+% \let\l@algocf\l@figure
 
-\let\oldlistofalgorithms\listofalgorithms
-\renewcommand{\listofalgorithms}{{%
-      \setlength{\cftfigurenumwidth}{6.2em} % espaço onde a palavra "Algoritmo" é escrita
-      \renewcommand{\cftfigurepresnum}{Algoritmo } % escrita que precede cada entrada na lista
-      \renewcommand{\cftfigureaftersnum}{\hfill--\hfill} % traço na frente da escrita que precede as entradas na lista
-      \part*{\listalgorithmcfname}\pagestyle{empty}\@starttoc{loa}\cleardoublepage % titulo com formato padrão de todas as listas
-    }}
+% \let\oldlistofalgorithms\listofalgorithms
+% \renewcommand{\listofalgorithms}{{%
+%       \setlength{\cftfigurenumwidth}{6.2em} % espaço onde a palavra "Algoritmo" é escrita
+%       \renewcommand{\cftfigurepresnum}{Algoritmo } % escrita que precede cada entrada na lista
+%       \renewcommand{\cftfigureaftersnum}{\hfill--\hfill} % traço na frente da escrita que precede as entradas na lista
+%       \part*{\listalgorithmcfname}\pagestyle{empty}\@starttoc{loa}\cleardoublepage % titulo com formato padrão de todas as listas
+%     }}
 
 \RequirePackage{amsthm,thmtools}
 \renewcommand{\listtheoremname}{Lista de Teoremas} % traduz nome da lista de teoremas
@@ -451,11 +451,11 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\settocpreprocessor{chapter}{%
-  \let\tempf@rtoc\f@rtoc%
-  \def\f@rtoc{%
-    \texorpdfstring{\MakeTextUppercase{\tempf@rtoc}}{\tempf@rtoc}}%
-}
+% \settocpreprocessor{chapter}{%
+%   \let\tempf@rtoc\f@rtoc%
+%   \def\f@rtoc{%
+%     \texorpdfstring{\MakeTextUppercase{\tempf@rtoc}}{\tempf@rtoc}}%
+% }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \renewcommand{\cftchapterfont}{\bfseries} % titulo de capítulos em negrito
@@ -485,10 +485,10 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\renewcommand{\listoftheorems}{\begingroup%
-  \let\oldnumberline\numberline%
-  \renewcommand{\numberline}{Teorema~\oldnumberline}%
-  \part*{\listtheoremname}\thispagestyle{empty}\@starttoc{loe}\cleardoublepage\endgroup}
+% \renewcommand{\listoftheorems}{\begingroup%
+%   \let\oldnumberline\numberline%
+%   \renewcommand{\numberline}{Teorema~\oldnumberline}%
+%   \part*{\listtheoremname}\thispagestyle{empty}\@starttoc{loe}\cleardoublepage\endgroup}
 
 \def\and{\\} % modifica função do comando \and para ele ser usado na declaração de múltiplos autores
 
@@ -602,12 +602,12 @@
   \renewcommand{\indexname}{\'Indice}%
 }
 
-\let\oldprintindex\printindex
-\renewcommand{\printindex}{\clearpage\phantomsection\addcontentsline{toc}{chapter}{\hspace{\cftchapternumwidth}\'INDICE}%
-  \renewcommand{\chapter}{%
-    \@startsection{chapter}{0}{0pt}{0pt}{1.5cm}{\clearpage\fontsize{12pt}{14.4pt}\bfseries\MakeUppercase}}%
-  \oldprintindex%
-}%
+% \let\oldprintindex\printindex
+% \renewcommand{\printindex}{\clearpage\phantomsection\addcontentsline{toc}{chapter}{\hspace{\cftchapternumwidth}\'INDICE}%
+%   \renewcommand{\chapter}{%
+%     \@startsection{chapter}{0}{0pt}{0pt}{1.5cm}{\clearpage\fontsize{12pt}{14.4pt}\bfseries\MakeUppercase}}%
+%   \oldprintindex%
+% }%
 
 \ifpdfa
   \RequirePackage[a-1b]{pdfx}
@@ -712,7 +712,7 @@
 
 \DeclareFieldFormat{url}{\bibstring{urlfrom}\addcolon\addspace\url{#1}} %
 
-\let\oldprintbibliography\printbibliography
+% \let\oldprintbibliography\printbibliography
 
 \renewcommand{\printbibliography}{%
   \linespread{1}
