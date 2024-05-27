@@ -405,56 +405,56 @@
 \newcommand*{\memRTLmainraggedright}{\raggedright}
 \newcommand*{\memRTLmainraggedleft}{\raggedleft}
 
-\newlength{\stockheight}
+\newlength{\stockheightfei}
 \newlength{\stockwidth}
 \newlength{\trimtop}
 \newlength{\trimedge}
 
-\newcommand*{\stockdbill}     {\stockheight=7in    \stockwidth=3in}
-\newcommand*{\stockstatement} {\stockheight=8.5in  \stockwidth=5.5in}
-\newcommand*{\stockexecutive} {\stockheight=10.5in \stockwidth=7.25in}
-\newcommand*{\stockletter}    {\stockheight=11in   \stockwidth=8.5in}
-\newcommand*{\stockold}       {\stockheight=12in   \stockwidth=9in}
-\newcommand*{\stocklegal}     {\stockheight=14in   \stockwidth=8.5in}
-\newcommand*{\stockledger}    {\stockheight=17in   \stockwidth=11in}
-\newcommand*{\stockbroadsheet}{\stockheight=22in   \stockwidth=17in}
+\newcommand*{\stockdbill}     {\stockheightfei=7in    \stockwidth=3in}
+\newcommand*{\stockstatement} {\stockheightfei=8.5in  \stockwidth=5.5in}
+\newcommand*{\stockexecutive} {\stockheightfei=10.5in \stockwidth=7.25in}
+\newcommand*{\stockletter}    {\stockheightfei=11in   \stockwidth=8.5in}
+\newcommand*{\stockold}       {\stockheightfei=12in   \stockwidth=9in}
+\newcommand*{\stocklegal}     {\stockheightfei=14in   \stockwidth=8.5in}
+\newcommand*{\stockledger}    {\stockheightfei=17in   \stockwidth=11in}
+\newcommand*{\stockbroadsheet}{\stockheightfei=22in   \stockwidth=17in}
 
-\newcommand*{\stockpottvo}      {\stockheight=6.25in \stockwidth=4in}
-\newcommand*{\stockfoolscapvo}  {\stockheight=6.75in \stockwidth=4.25in}
-\newcommand*{\stockcrownvo}     {\stockheight=7.5in  \stockwidth=5in}
-\newcommand*{\stockpostvo}      {\stockheight=8in    \stockwidth=5in}
-\newcommand*{\stocklargecrownvo}{\stockheight=8in    \stockwidth=5.25in}
-\newcommand*{\stocklargepostvo} {\stockheight=8.25in \stockwidth=5.25in}
-\newcommand*{\stocksmalldemyvo} {\stockheight=8.5in  \stockwidth=5.675in}
-\newcommand*{\stockdemyvo}      {\stockheight=8.75in  \stockwidth=5.675in}
-\newcommand*{\stockmediumvo}    {\stockheight=9in     \stockwidth=5.75in}
-\newcommand*{\stocksmallroyalvo}{\stockheight=9.25in  \stockwidth=6.175in}
-\newcommand*{\stockroyalvo}     {\stockheight=10in    \stockwidth=6.25in}
-\newcommand*{\stocksuperroyalvo}{\stockheight=10.25in \stockwidth=6.75in}
-\newcommand*{\stockimperialvo}  {\stockheight=11in    \stockwidth=7.5in}
+\newcommand*{\stockpottvo}      {\stockheightfei=6.25in \stockwidth=4in}
+\newcommand*{\stockfoolscapvo}  {\stockheightfei=6.75in \stockwidth=4.25in}
+\newcommand*{\stockcrownvo}     {\stockheightfei=7.5in  \stockwidth=5in}
+\newcommand*{\stockpostvo}      {\stockheightfei=8in    \stockwidth=5in}
+\newcommand*{\stocklargecrownvo}{\stockheightfei=8in    \stockwidth=5.25in}
+\newcommand*{\stocklargepostvo} {\stockheightfei=8.25in \stockwidth=5.25in}
+\newcommand*{\stocksmalldemyvo} {\stockheightfei=8.5in  \stockwidth=5.675in}
+\newcommand*{\stockdemyvo}      {\stockheightfei=8.75in  \stockwidth=5.675in}
+\newcommand*{\stockmediumvo}    {\stockheightfei=9in     \stockwidth=5.75in}
+\newcommand*{\stocksmallroyalvo}{\stockheightfei=9.25in  \stockwidth=6.175in}
+\newcommand*{\stockroyalvo}     {\stockheightfei=10in    \stockwidth=6.25in}
+\newcommand*{\stocksuperroyalvo}{\stockheightfei=10.25in \stockwidth=6.75in}
+\newcommand*{\stockimperialvo}  {\stockheightfei=11in    \stockwidth=7.5in}
 
-\newcommand*{\stockmcrownvo}      {\stockheight=186mm \stockwidth=123mm}
-\newcommand*{\stockmlargecrownvo} {\stockheight=198mm \stockwidth=129mm}
-\newcommand*{\stockmdemyvo}       {\stockheight=216mm \stockwidth=138mm}
-\newcommand*{\stockmsmallroyalvo} {\stockheight=234mm \stockwidth=156mm}
+\newcommand*{\stockmcrownvo}      {\stockheightfei=186mm \stockwidth=123mm}
+\newcommand*{\stockmlargecrownvo} {\stockheightfei=198mm \stockwidth=129mm}
+\newcommand*{\stockmdemyvo}       {\stockheightfei=216mm \stockwidth=138mm}
+\newcommand*{\stockmsmallroyalvo} {\stockheightfei=234mm \stockwidth=156mm}
 
-\newcommand*{\stockao}  {\stockheight=1189mm \stockwidth=841mm}
-\newcommand*{\stockai}  {\stockheight=841mm \stockwidth=594mm}
-\newcommand*{\stockaii} {\stockheight=594mm \stockwidth=420mm}
-\newcommand*{\stockaiii}{\stockheight=420mm \stockwidth=297mm}
-\newcommand*{\stockaiv} {\stockheight=297mm \stockwidth=210mm}
-\newcommand*{\stockav}  {\stockheight=210mm \stockwidth=148mm}
-\newcommand*{\stockavi} {\stockheight=148mm \stockwidth=105mm}
-\newcommand*{\stockavii}{\stockheight=105mm \stockwidth=74mm}
+\newcommand*{\stockao}  {\stockheightfei=1189mm \stockwidth=841mm}
+\newcommand*{\stockai}  {\stockheightfei=841mm \stockwidth=594mm}
+\newcommand*{\stockaii} {\stockheightfei=594mm \stockwidth=420mm}
+\newcommand*{\stockaiii}{\stockheightfei=420mm \stockwidth=297mm}
+\newcommand*{\stockaiv} {\stockheightfei=297mm \stockwidth=210mm}
+\newcommand*{\stockav}  {\stockheightfei=210mm \stockwidth=148mm}
+\newcommand*{\stockavi} {\stockheightfei=148mm \stockwidth=105mm}
+\newcommand*{\stockavii}{\stockheightfei=105mm \stockwidth=74mm}
 
-\newcommand*{\stockbo}  {\stockheight=1414mm \stockwidth=1000mm}
-\newcommand*{\stockbi}  {\stockheight=1000mm \stockwidth=707mm}
-\newcommand*{\stockbii} {\stockheight=707mm \stockwidth=500mm}
-\newcommand*{\stockbiii}{\stockheight=500mm \stockwidth=353mm}
-\newcommand*{\stockbiv} {\stockheight=353mm \stockwidth=250mm}
-\newcommand*{\stockbv}  {\stockheight=250mm \stockwidth=176mm}
-\newcommand*{\stockbvi} {\stockheight=176mm \stockwidth=125mm}
-\newcommand*{\stockbvii}{\stockheight=125mm \stockwidth=88mm}
+\newcommand*{\stockbo}  {\stockheightfei=1414mm \stockwidth=1000mm}
+\newcommand*{\stockbi}  {\stockheightfei=1000mm \stockwidth=707mm}
+\newcommand*{\stockbii} {\stockheightfei=707mm \stockwidth=500mm}
+\newcommand*{\stockbiii}{\stockheightfei=500mm \stockwidth=353mm}
+\newcommand*{\stockbiv} {\stockheightfei=353mm \stockwidth=250mm}
+\newcommand*{\stockbv}  {\stockheightfei=250mm \stockwidth=176mm}
+\newcommand*{\stockbvi} {\stockheightfei=176mm \stockwidth=125mm}
+\newcommand*{\stockbvii}{\stockheightfei=125mm \stockwidth=88mm}
 
 \newcommand*{\pagedbill}     {\paperheight=7in    \paperwidth=3in}
 \newcommand*{\pagestatement} {\paperheight=8.5in  \paperwidth=5.5in}
@@ -547,7 +547,7 @@
 \DeclareOption{imperialvopaper}{\stockimperialvo}
 
 \DeclareOption{ebook}
-   {\setlength\stockheight {9in}%
+   {\setlength\stockheightfei {9in}%
     \setlength\stockwidth  {6in}}
 
 \newif\ifmemlandscape
@@ -640,8 +640,8 @@
                 portrait}
 \ProcessOptions*
   \ifmemlandscape
-    \setlength\@tempdima  {\stockheight}
-    \setlength\stockheight{\stockwidth}
+    \setlength\@tempdima  {\stockheightfei}
+    \setlength\stockheightfei{\stockwidth}
     \setlength\stockwidth {\@tempdima}
   \fi
 
@@ -890,7 +890,7 @@
   \fi}
 
 \newcommand{\setstocksize}[2]{%
-  \setlength{\stockheight}{#1}%
+  \setlength{\stockheightfei}{#1}%
   \setlength{\stockwidth}{#2}}
 \newcommand{\settrims}[2]{%
   \setlength{\trimtop}{#1}%
@@ -975,7 +975,7 @@
   \setlength{\skip\@mpfootinsv@r}{#2}
 }
 
-\settrimmedsize{\stockheight}{\stockwidth}{*}
+\settrimmedsize{\stockheightfei}{\stockwidth}{*}
 \settrims{\z@}{\z@}
 
 \setlength{\@tempdimb}{1.14\lxvchars}
@@ -1131,7 +1131,7 @@
   \@memnegtest{\foremargin}
   \@memznegtest{\marginparsep}
   \@memznegtest{\marginparwidth}
-  \@memznegtest{\stockheight}
+  \@memznegtest{\stockheightfei}
   \@memznegtest{\paperheight}
   \@memznegtest{\textheight}
 %%%  \@memznegtest{\uppermargin}
@@ -1193,14 +1193,14 @@
                         by \the\@tempdima}%
                        {\@ehd}
   \fi
-  \@tempdima = \stockheight
+  \@tempdima = \stockheightfei
   \advance\@tempdima -\trimtop
   \advance\@tempdima -\paperheight
   \ifdim\@tempdima<\@tempdimb
     \@tempdima = -\@tempdima
     \@memerror{\protect\paperheight\space (\the\paperheight) and/or
                         \protect\trimtop\space (\the\trimtop)
-                        are too large for \protect\stockheight\space (\the\stockheight)
+                        are too large for \protect\stockheightfei\space (\the\stockheightfei)
                         by \the\@tempdima}%
                        {\@ehd}
   \fi
@@ -1334,7 +1334,7 @@
   \typeout{}
   \typeout{******************************************************}
  %   \typeout{Stock height and width:
- %                  \the\stockheight\space by \the\stockwidth}
+ %                  \the\stockheightfei\space by \the\stockwidth}
  %   \typeout{Top and edge trims:
  %                  \the\trimtop\space and \the\trimedge}
  %   \typeout{Page height and width:
@@ -1365,7 +1365,7 @@
  %                   \the\sidefoothsep\space and \the\sidefootwidth}
  %   \typeout{Sidefootvsep and sidefootheight:
  %                   \the\sidefootvsep\space and \the\sidefootheight}
-  \mem@typeouttwolengths{Stock height and width}{\stockheight}{by}{\stockwidth}
+  \mem@typeouttwolengths{Stock height and width}{\stockheightfei}{by}{\stockwidth}
   \mem@typeouttwolengths{Top and edge trims}{\trimtop}{and}{\trimedge}
   \mem@typeouttwolengths{Page height and width}{\paperheight}{by}{\paperwidth}
   \mem@typeouttwolengths{Text height and width}{\textheight}{by}{\textwidth}
@@ -1390,16 +1390,16 @@
   \typeoutlayout}
 
 \newcommand\mem@fixpagelayout{%
-  \@ifundefined{pdfpageheight}{}{\pdfpageheight=\the\stockheight}
+  \@ifundefined{pdfpageheight}{}{\pdfpageheight=\the\stockheightfei}
   \@ifundefined{pdfpagewidth}{}{\pdfpagewidth=\the\stockwidth}
-  \@ifundefined{pageheight}{}{\pageheight=\the\stockheight}
+  \@ifundefined{pageheight}{}{\pageheight=\the\stockheightfei}
   \@ifundefined{pagewidth}{}{\pagewidth=\the\stockwidth}
   \@ifundefined{pdfvorigin}{}{\ifdim\pdfvorigin=0pt\pdfvorigin=1in\fi}
   \@ifundefined{pdfhorigin}{}{\ifdim\pdfhorigin=0pt\pdfhorigin=1in\fi}
   \ifluatex\else
     \ifxetex\else
       \ifpdf\else
-        \AtBeginDvi{\special{papersize=\the\stockwidth,\the\stockheight}}
+        \AtBeginDvi{\special{papersize=\the\stockwidth,\the\stockheightfei}}
       \fi
     \fi
   \fi
@@ -1410,7 +1410,7 @@
 
 \newcommand*{\fixpdflayout}{%
   \ClassWarning{memoir}{As of 2018, \string\fixpdflayout\ is no longer used}
- % \pdfpageheight=\the\stockheight
+ % \pdfpageheight=\the\stockheightfei
  % \pdfpagewidth=\the\stockwidth
  % \ifxetex\else
  % \ifdim\pdfvorigin=0pt\pdfvorigin=1in\fi
@@ -1419,7 +1419,7 @@
 }
 \newcommand*{\fixdvipslayout}{%
   \ClassWarning{memoir}{As of 2018, \string\fixdvipslayout\ is no longer used}
-  %\AtBeginDvi{\special{papersize=\the\stockwidth,\the\stockheight}}
+  %\AtBeginDvi{\special{papersize=\the\stockwidth,\the\stockheightfei}}
 }
 
 
@@ -1477,11 +1477,11 @@
 
 \newcommand*{\setpagebl}[3]{%
   \settrimmedsize{#1}{#2}{#3}%
-  \trimtop=\stockheight \advance\trimtop -\paperheight
+  \trimtop=\stockheightfei \advance\trimtop -\paperheight
   \trimedge=\stockwidth \advance\trimedge -\paperwidth}
 \newcommand*{\setpageml}[3]{%
   \settrimmedsize{#1}{#2}{#3}
-  \trimtop=\stockheight \advance\trimtop -\paperheight
+  \trimtop=\stockheightfei \advance\trimtop -\paperheight
     \advance\trimtop -0.5\trimtop
   \trimedge=\stockwidth \advance\trimedge -\paperwidth}
 \newcommand*{\setpagetl}[3]{%
@@ -1500,21 +1500,21 @@
   \trimedge=0pt}
 \newcommand*{\setpagemr}[3]{%
   \settrimmedsize{#1}{#2}{#3}%
-  \trimtop=\stockheight \advance\trimtop -\paperheight
+  \trimtop=\stockheightfei \advance\trimtop -\paperheight
     \advance\trimtop -0.5\trimtop
   \trimedge=0pt}
 \newcommand*{\setpagebr}[3]{%
   \settrimmedsize{#1}{#2}{#3}%
-  \trimtop=\stockheight  \advance\trimtop -\paperheight
+  \trimtop=\stockheightfei  \advance\trimtop -\paperheight
   \trimedge=0pt}
 \newcommand*{\setpagebm}[3]{%
   \settrimmedsize{#1}{#2}{#3}%
-  \trimtop=\stockheight \advance\trimtop -\paperheight
+  \trimtop=\stockheightfei \advance\trimtop -\paperheight
   \trimedge=\stockwidth \advance\trimedge -\paperwidth
     \advance\trimedge -0.5\trimedge}
 \newcommand*{\setpagecc}[3]{%
   \settrimmedsize{#1}{#2}{#3}%
-  \trimtop=\stockheight \advance\trimtop -\paperheight
+  \trimtop=\stockheightfei \advance\trimtop -\paperheight
     \advance\trimtop -0.5\trimtop
   \trimedge=\stockwidth \advance\trimedge -\paperwidth
     \advance\trimedge -0.5\trimedge}
@@ -10952,7 +10952,7 @@
     \put(-24,0){\oval(12,12)}
   \end{picture}}}
 %% \renewcommand*{\trimmarks}{%
-%% %%  \special{papersize=\the\stockwidth,\the\stockheight}
+%% %%  \special{papersize=\the\stockwidth,\the\stockheightfei}
 %%   {%
 %%   \vbox to \z@{\vskip-1in \vskip\trimtop % top of logical page
 %%     \hb@xt@\z@{\hskip-1in
