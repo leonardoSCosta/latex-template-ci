@@ -3,10 +3,10 @@ compile:
   image: registry.gitlab.com/islandoftex/images/texlive:latest
   script:
     - cd texto/
-    # - make pdf
-    - pdflatex template.tex
-    - biber template
-    - pdflatex template.tex
+    - make pdf
+    # - pdflatex template.tex
+    # - biber template
+    # - pdflatex template.tex
     - ls
     - mv template.pdf ../
   artifacts:
